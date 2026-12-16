@@ -14,7 +14,7 @@ Collection of articles about [Trustroots.org](https://www.trustroots.org/)
 
 ### 2015
 * Apr 22 - [The Hitchwiki Hackathon House](https://wandrlymagazine.com/the-hitchwiki-hackathon-house/)
-* Mar 17 - [My experience with Trustroots – a hospitality website for hitchhikers] (https://travelwithoutmoney.org/my-experience-with-trustroots-a-hospitality-website-for-hitchhikers/)
+* Mar 17 - [My experience with Trustroots – a hospitality website for hitchhikers](https://travelwithoutmoney.org/my-experience-with-trustroots-a-hospitality-website-for-hitchhikers/)
 * Mar 7 - [Hospitality Networks: The Current Field](http://thedrawingboard.net/hospitality-networks-the-current-field/)
 
 - - -

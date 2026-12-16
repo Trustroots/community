@@ -18,7 +18,7 @@ For example:
 ## Overview of social media accounts
 
 
-we have:
+We have:
 - [x] [Newsletter](http://ideas.trustroots.org/newsletter/)
 - [x] [Blog](http://ideas.trustroots.org)
 - [x] [FB page](https://www.facebook.com/trustroots.org)
